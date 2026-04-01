@@ -1,0 +1,250 @@
+[
+  {
+    "id": "TASK-000001",
+    "title": "Create simple digital agency landing page from research",
+    "mdPath": "tasks/TASK-000001__digital-agency-landing-test.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 4,
+    "status": "done",
+    "createdAt": "2026-03-12T10:18:21.693641+00:00",
+    "updatedAt": "2026-03-12T10:25:11.655363+00:00"
+  },
+  {
+    "id": "TASK-000002",
+    "title": "Create simple SaaS landing page for live Team Room demo",
+    "mdPath": "tasks/TASK-000002__saas-landing-live-demo.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 4,
+    "status": "done",
+    "createdAt": "2026-03-12T11:00:10.227532+00:00",
+    "updatedAt": "2026-03-12T11:52:21.185553+00:00"
+  },
+  {
+    "id": "TASK-000003",
+    "title": "Run Team Room smoke test task",
+    "mdPath": "tasks/TASK-000003__team-room-smoke-test.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 4,
+    "status": "done",
+    "createdAt": "2026-03-17T05:08:14.279494+00:00",
+    "updatedAt": "2026-03-17T05:38:41.474815+00:00"
+  },
+  {
+    "id": "TASK-000004",
+    "title": "Create brochure site for private realtor renting apartments in elite residential complexes",
+    "mdPath": "tasks/TASK-000004__elite-realtor-brochure-site.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 4,
+    "status": "done",
+    "createdAt": "2026-03-17T06:42:00Z",
+    "updatedAt": "2026-03-17T06:47:50.247819+00:00"
+  },
+  {
+    "id": "TASK-000005",
+    "title": "Create one-page flower shop showcase landing with three bouquet cards",
+    "mdPath": "tasks/TASK-000005__flower-boutique-showcase-landing.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 4,
+    "status": "done",
+    "createdAt": "2026-03-17T07:19:00.972096+00:00",
+    "updatedAt": "2026-03-17T07:22:31.629150+00:00"
+  },
+  {
+    "id": "TASK-000006",
+    "title": "Create one-page landing for OpenClaw agent",
+    "mdPath": "tasks/TASK-000006__openclaw-agent-landing.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 4,
+    "status": "done",
+    "createdAt": "2026-03-17T14:28:44Z",
+    "updatedAt": "2026-03-17T14:32:41.300344+00:00"
+  },
+  {
+    "id": "TASK-000007",
+    "title": "Сделать одностраничный сайт-визитку для стилиста и имиджмейкера Кира Андраж",
+    "mdPath": "tasks/TASK-000007__kira-andrazh-landing.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 3,
+    "status": "active",
+    "createdAt": "2026-03-30T14:06:10.776063+01:00",
+    "updatedAt": "2026-03-30T14:37:07.634286+01:00"
+  },
+  {
+    "id": "TASK-000008",
+    "title": "Live pipeline smoke card",
+    "mdPath": "tasks/TASK-000008__live-pipeline-smoke-card.md",
+    "pipeline": [
+      [
+        "research",
+        "business-analyst"
+      ],
+      [
+        "frontend_impl",
+        "frontend"
+      ],
+      [
+        "review",
+        "reviewer"
+      ],
+      [
+        "qa",
+        "qa"
+      ],
+      [
+        "done",
+        "orchestrator"
+      ]
+    ],
+    "phaseIdx": 4,
+    "status": "done",
+    "createdAt": "2026-04-01T08:47:00+03:00",
+    "updatedAt": "2026-04-01T06:49:35.056366+01:00"
+  }
+]

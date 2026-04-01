@@ -1,0 +1,43 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+
+# Environment / local overrides
+.env
+.env.*
+!.env.example
+
+# Dependencies / build caches
+node_modules/
+dist/
+.vite/
+.cache/
+coverage/
+
+# Project-generated outputs
+out/
+tmp-task-*.md
+
+# Dashboard build/runtime artifacts
+dashboard/dist/
+dashboard/node_modules/
+dashboard/public/data/
+
+# Runtime state
+team/runtime/*.json
+team/runtime/*.jsonl
+team/runtime/*.log
+team/mailbox/inbox/*.json
+tmp/
+task-runs/
